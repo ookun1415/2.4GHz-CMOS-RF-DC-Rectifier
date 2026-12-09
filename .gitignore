@@ -1,0 +1,65 @@
+# ==============================================================================
+# Foundry PDK, Tape-out, and EDA Proprietary Files (STRICTLY DO NOT COMMIT)
+# ==============================================================================
+# Layout / Tape-out / Mask data
+*.gds
+*.gds2
+*.oas
+*.lef
+*.def
+*.cdl
+*.sp
+*.spi
+*.scs
+*.cir
+*.net
+
+# Cadence Virtuoso / Assura / Calibre / PVS
+*.oa
+*.cdb
+*.log
+*.log.*
+*.cdslck
+*.cdslck.*
+CDS.log*
+lib.defs
+cds.lib
+tech.db
+display.drf
+*.drc
+*.lvs
+*.erc
+*.pex
+*.rcx
+*.calibre*
+*.svdb/
+
+# Keysight ADS workspaces & Momentum EM databases
+*.dsn
+*.dds
+*.zap
+*.wrk/
+*.ads/
+data/
+simulation/
+*.mom
+*.emds
+*.s2p
+*.s4p
+*.snp
+
+# Proprietary archives & large media
+*.rar
+*.7z
+*.zip
+*.tar.gz
+*.mov
+*.MOV
+*.mp4
+
+# Office drafts & OS clutter
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
